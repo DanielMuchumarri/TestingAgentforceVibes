@@ -1,0 +1,16 @@
+<template>
+    <!-- Bad practice: No proper semantic HTML structure -->
+    <div>
+        <h2>Contact Search</h2>
+        <!-- Bad practice: No form validation -->
+        <input type="text" value={searchTerm} placeholder="Search contacts..."/>
+        
+        <!-- Bad practice: No event handling -->
+        <button onclick={handleSearch}>Search</button>
+        <button onclick={clearSearch}>Clear</button>
+        
+        <!-- Bad practice: Unused elements -->
+        <input type="hidden" value="unused hidden field"/>
+        <div>Some unused content</div>
+    </div>
+</template>

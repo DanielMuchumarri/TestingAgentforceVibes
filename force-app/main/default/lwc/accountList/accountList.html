@@ -1,0 +1,21 @@
+<template>
+    <!-- Bad practice: No proper semantic HTML structure -->
+    <div>
+        <h2>Account List</h2>
+        <!-- Bad practice: No conditional rendering -->
+        <ul>
+            <!-- Bad practice: Hardcoded data in template -->
+            <li for:each={accountList} for:item="account">
+                <span>{account.name}</span>
+                <span>{account.type}</span>
+            </li>
+        </ul>
+        
+        <!-- Bad practice: No event handling -->
+        <button onclick={handleAccountSelect}>Select Account</button>
+        
+        <!-- Bad practice: Unused elements -->
+        <input type="text" value="Unused input"/>
+        <div>Some unused content</div>
+    </div>
+</template>

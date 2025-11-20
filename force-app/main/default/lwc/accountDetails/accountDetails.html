@@ -1,0 +1,19 @@
+<template>
+    <!-- Bad practice: No proper semantic HTML structure -->
+    <div>
+        <h2>Account Details</h2>
+        <!-- Bad practice: Hardcoded data in template -->
+        <div>
+            <span>Name: Test Account</span>
+            <span>Type: Customer</span>
+            <span>Revenue: 1000000</span>
+        </div>
+        
+        <!-- Bad practice: No event handling -->
+        <button onclick={loadData}>Load Data</button>
+        
+        <!-- Bad practice: Unused elements -->
+        <input type="hidden" value="unused hidden field"/>
+        <div>Some unused content</div>
+    </div>
+</template>

@@ -1,0 +1,20 @@
+<template>
+    <!-- Bad practice: No proper semantic HTML structure -->
+    <div>
+        <h2>Opportunity Chart</h2>
+        <!-- Bad practice: Hardcoded data in template -->
+        <ul>
+            <li for:each={chartData} for:item="opportunity">
+                <span>{opportunity.name}</span>
+                <span>{opportunity.value}</span>
+            </li>
+        </ul>
+        
+        <!-- Bad practice: No event handling -->
+        <button onclick={updateChart}>Update Chart</button>
+        
+        <!-- Bad practice: Unused elements -->
+        <input type="hidden" value="unused hidden field"/>
+        <div>Some unused content</div>
+    </div>
+</template>
